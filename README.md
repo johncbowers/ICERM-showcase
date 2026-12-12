@@ -2,8 +2,11 @@
 
 A small gallery of mathematical games made during the ICERM Coding Workshop 2026.
 
-- **ModCube:** https://johncbowers.github.io/ModCube/
-- **Stacks:** https://johncbowers.github.io/stacks-game/
+| ModCube | Stacks |
+| --- | --- |
+| [![ModCube screenshot](assets/modcube.jpg)](https://johncbowers.github.io/ModCube/) | [![Stacks screenshot](assets/stacks.jpg)](https://johncbowers.github.io/stacks-game/) |
+| Twist cube layers and explore arithmetic modulo 3. | Match a stepped pile through constrained cube transfers. |
+| [Play ModCube](https://johncbowers.github.io/ModCube/) · [Source](https://github.com/johncbowers/ModCube) | [Play Stacks](https://johncbowers.github.io/stacks-game/) · [Source](https://github.com/johncbowers/stacks-game) |
 
 ## Publish
 

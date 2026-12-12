@@ -16,6 +16,8 @@ Plain static HTML/CSS; no framework, build, JavaScript, external fonts or runtim
 ## Development and verification
 Completed: gallery design/content, mobile CSS, game screenshots, README/handoff. Both live game pages were opened successfully; screenshot crops were visually inspected. Link/image structure is checked before source publication. The website should be visually checked in a browser after Pages deployment, including keyboard traversal and mobile layout. Do not infer visual QA from source checks.
 
+Source publication succeeded on `main`. Pages activation remains pending: the available browser session is signed out of GitHub and the CLI has no API login. The repository README includes clickable screenshot previews and Play links so it can be shared immediately.
+
 No mathematical algorithms are implemented here; descriptions should accurately summarize the linked games. Screenshots show representative states, not solver proofs. Game source remains in the original repositories.
 
 ## Run and deploy

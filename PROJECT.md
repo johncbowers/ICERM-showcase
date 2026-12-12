@@ -27,7 +27,9 @@ Open `index.html` directly; no installation needed. Publish files at the root of
 Add further workshop projects as requested. Check the live gallery after Pages has deployed. No forms, analytics, search/filter, or embedded games are included; this is a concise launch point for playing the projects.
 
 ## Presentation revision
-Simplified to follow the compact card approach at https://pervezali1.github.io/ICERM/ : small attribution line, modest title, screenshot cards with one-sentence descriptions/topic tags/Play text, and two quiet footer links. Removed the separate masthead, large slogan, expository lead, section introduction, card numbers and duplicate action rows. Entire cards are keyboard-focusable links; images remain actual screenshots with contain sizing. No JavaScript. Browser visual QA after this revision remains pending.
+Simplified to follow the compact card approach at https://pervezali1.github.io/ICERM/ : small attribution line, modest title, screenshot cards with one-sentence descriptions/topic tags/Play text, and two quiet footer links. Removed the separate masthead, large slogan, expository lead, section introduction, card numbers and duplicate action rows. Entire cards are keyboard-focusable links; images remain actual screenshots with contain sizing. No JavaScript. Desktop presentation was visually inspected on the live deployed page after the compact-card correction; both cards measure about 317px wide, matching the reference. Physical-phone verification remains outstanding.
 
 ## Compact card sizing
 Use auto-fill, not auto-fit, for the 300px-minimum grid columns. At the 1040px page maximum (992px content width), this retains three ~317px column slots even when only two games exist. Auto-fit previously collapsed the empty slot and stretched two cards to ~486px, unlike the reference gallery. On narrower screens the grid naturally uses two or one column.
+
+Stylesheet link uses a version query to prevent an older auto-fit layout from persisting in browser caches. Live desktop screenshot confirmed the three-slot grid with two compact cards.

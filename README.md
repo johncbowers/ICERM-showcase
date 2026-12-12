@@ -19,8 +19,8 @@ Workshop gallery: https://abramsaaron.github.io/ICERM-Coding-Workshop-2026/
 ## Add another project
 
 1. Add a screenshot to `assets/` using a lowercase filename without spaces.
-2. Copy one `<article class="project">` block in `index.html` and paste it inside `.grid`.
-3. Update the screenshot filename, actual image dimensions, alt text, title, description, topic tags, Play link and GitHub source link. Update the small card number.
+2. Copy one `<a class="card">` block in `index.html` and paste it inside `.apps`.
+3. Update the screenshot filename, actual image dimensions, alt text, title (and its matching aria-labelledby ID), description, topic tags and game link. Add its source link to this README if useful.
 4. Commit and push. Pages republishes from `main` after it has been enabled.
 
 Use actual screenshots rather than mock artwork. Current JPEG screenshots show the deployed games' canvas views and were captured December 12, 2026. The preview images and CSS are stored locally, so visitors load no external assets or tracking scripts. Game links take visitors to their individual deployed sites.
@@ -28,7 +28,7 @@ Use actual screenshots rather than mock artwork. Current JPEG screenshots show t
 ## Files and checks
 
 - `index.html`: semantic gallery markup and project entries.
-- `style.css`: responsive two-column layout, single column on phones, focus states and reduced-motion support.
+- `style.css`: compact responsive card grid, whole-card Play links, focus states and reduced-motion support.
 - `assets/`: game screenshots and small SVG favicon.
 - `PROJECT.md`: persistent context and verification status.
 - `.nojekyll`: serve as plain static files on GitHub Pages.

@@ -3,45 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Interactive mathematical games by John Bowers, made during the ICERM AI-assisted coding workshop: ModCube and Stacks.">
-<title>John Bowers · ICERM Showcase</title>
+<meta name="description" content="Mathematical games by John Bowers, made at the ICERM Coding Workshop 2026: ModCube and Stacks.">
+<title>Mathematical games · John Bowers · ICERM</title>
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#projects">Skip to projects</a>
-<header class="masthead wrap">
-<a class="identity" href="./"><span class="mark" aria-hidden="true">JB</span><span>John Bowers</span></a>
-<a class="workshop-link" href="https://abramsaaron.github.io/ICERM-Coding-Workshop-2026/">Workshop gallery <span aria-hidden="true">↗</span></a>
+<a class="skip" href="#projects">Skip to games</a>
+<main>
+<header>
+<p class="eyebrow">John Bowers · James Madison University · ICERM 2026</p>
+<h1>Mathematical games</h1>
 </header>
-<main class="wrap">
-<section class="intro" aria-labelledby="title">
-<p class="eyebrow">ICERM Coding Workshop · 2026</p>
-<h1 id="title">Play with mathematics.</h1>
-<p class="lead">A few experiments in turning mathematical ideas into things you can play with. Made with AI-assisted coding at ICERM.</p>
-<p class="byline">John Bowers <span aria-hidden="true">/</span> James Madison University</p>
-</section>
-<section id="projects" aria-labelledby="projects-title">
-<div class="section-heading"><h2 id="projects-title">The collection</h2><span>Open a game and explore.</span></div>
-<div class="grid">
-<!-- Add another project by copying an article and updating its image, text and links. -->
-<article class="project">
-<a class="preview" href="https://johncbowers.github.io/ModCube/" aria-label="Play ModCube"><img src="assets/modcube.jpg" width="720" height="540" alt="ModCube: a three-dimensional cube puzzle with a missing corner and blue, gold, and purple cubes labeled 0, 1, and 2." fetchpriority="high"><span class="preview-link" aria-hidden="true">Play ModCube ↗</span></a>
-<div class="project-body"><div class="project-heading"><h3>ModCube</h3><span class="number" aria-hidden="true">01</span></div>
-<p>Twist a layer; change its numbers. A seven-cube puzzle combining Rubik-style moves with arithmetic modulo 3. Can you turn every cube blue?</p>
-<ul class="tags" aria-label="ModCube topics"><li>3D</li><li>Modular arithmetic</li></ul>
-<div class="project-actions"><a class="play" href="https://johncbowers.github.io/ModCube/">Play ModCube <span aria-hidden="true">↗</span></a><a class="source" href="https://github.com/johncbowers/ModCube">Source on GitHub</a></div></div>
-</article>
-<article class="project">
-<a class="preview" href="https://johncbowers.github.io/stacks-game/" aria-label="Play Stacks"><img src="assets/stacks.jpg" width="806" height="595" alt="Stacks: an isometric pile of blue cubes beside a smaller target pile, with stack heights marked on their top faces."><span class="preview-link" aria-hidden="true">Play Stacks ↗</span></a>
-<div class="project-body"><div class="project-heading"><h3>Stacks</h3><span class="number" aria-hidden="true">02</span></div>
-<p>Move one cube at a time to match a target, keeping the stacks in a descending pattern. Getting closer sometimes means taking a step away.</p>
-<ul class="tags" aria-label="Stacks topics"><li>Plane partitions</li><li>Planning puzzle</li></ul>
-<div class="project-actions"><a class="play" href="https://johncbowers.github.io/stacks-game/">Play Stacks <span aria-hidden="true">↗</span></a><a class="source" href="https://github.com/johncbowers/stacks-game">Source on GitHub</a></div></div>
-</article>
+<section class="apps" id="projects" aria-label="Games">
+<!-- Add a project by copying a card and updating its image, title, text and link. -->
+<a class="card" href="https://johncbowers.github.io/ModCube/" aria-labelledby="modcube-title">
+<img src="assets/modcube.jpg" width="720" height="540" alt="A seven-cube puzzle with blue, gold, and purple cubes labeled 0, 1, and 2." fetchpriority="high">
+<div class="body">
+<h2 id="modcube-title">ModCube</h2>
+<p>Twist cube layers and add or subtract modulo 3. Make every cube blue.</p>
+<div class="tags"><span>3D</span><span>Modular arithmetic</span></div>
+<span class="open">Play →</span>
 </div>
+</a>
+<a class="card" href="https://johncbowers.github.io/stacks-game/" aria-labelledby="stacks-title">
+<img src="assets/stacks.jpg" width="806" height="595" alt="An isometric pile of blue cubes beside a smaller target pile, with heights marked on top.">
+<div class="body">
+<h2 id="stacks-title">Stacks</h2>
+<p>Move cubes between neighboring stacks to match the target while preserving the stepped shape.</p>
+<div class="tags"><span>Plane partitions</span><span>Puzzles</span></div>
+<span class="open">Play →</span>
+</div>
+</a>
 </section>
+<footer><a href="https://abramsaaron.github.io/ICERM-Coding-Workshop-2026/">Workshop gallery</a><span aria-hidden="true"> · </span><a href="https://github.com/johncbowers/ICERM-showcase">Source code</a></footer>
 </main>
-<footer class="wrap"><p>Built to experiment. Best understood by playing.</p><nav aria-label="Footer"><a href="https://github.com/johncbowers/ICERM-showcase">Gallery source</a><a href="https://abramsaaron.github.io/ICERM-Coding-Workshop-2026/">All workshop projects ↗</a></nav></footer>
 </body>
 </html>

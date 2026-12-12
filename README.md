@@ -1,0 +1,33 @@
+# John Bowers · ICERM Showcase
+
+A small gallery of mathematical games made during the ICERM Coding Workshop 2026.
+
+- **ModCube:** https://johncbowers.github.io/ModCube/
+- **Stacks:** https://johncbowers.github.io/stacks-game/
+
+## Publish
+
+The repository root contains the complete static website. There is no build step or JavaScript dependency. Enable **Settings → Pages → Deploy from a branch → main → /(root)**.
+
+Expected live address: https://johncbowers.github.io/ICERM-showcase/
+
+Workshop gallery: https://abramsaaron.github.io/ICERM-Coding-Workshop-2026/
+
+## Add another project
+
+1. Add a screenshot to `assets/` using a lowercase filename without spaces.
+2. Copy one `<article class="project">` block in `index.html` and paste it inside `.grid`.
+3. Update the screenshot filename, actual image dimensions, alt text, title, description, topic tags, Play link and GitHub source link. Update the small card number.
+4. Commit and push. Pages republishes from `main` after it has been enabled.
+
+Use actual screenshots rather than mock artwork. Current JPEG screenshots show the deployed games' canvas views and were captured December 12, 2026. The preview images and CSS are stored locally, so visitors load no external assets or tracking scripts. Game links take visitors to their individual deployed sites.
+
+## Files and checks
+
+- `index.html`: semantic gallery markup and project entries.
+- `style.css`: responsive two-column layout, single column on phones, focus states and reduced-motion support.
+- `assets/`: game screenshots and small SVG favicon.
+- `PROJECT.md`: persistent context and verification status.
+- `.nojekyll`: serve as plain static files on GitHub Pages.
+
+Open `index.html` directly to preview locally. Check both Play links, source links, image loading, keyboard focus and phone layout before sharing.

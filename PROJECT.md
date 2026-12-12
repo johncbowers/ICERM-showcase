@@ -1,0 +1,25 @@
+# ICERM Showcase
+
+## Goal and scope
+A public, extensible personal gallery for John Bowers (James Madison University), linking projects made during the ICERM Coding Workshop 2026. Initial cards are ModCube and Stacks, each with an actual screenshot, short description, mathematical topic tags, Play link and source repository. Includes a link to the workshop-wide gallery.
+
+## Architecture
+Plain static HTML/CSS; no framework, build, JavaScript, external fonts or runtime dependencies. `index.html` contains editable article cards. `style.css` uses a two-column desktop grid and one column below 680px, responsive typography, keyboard focus styling and reduced-motion support. `assets/modcube.jpg` and `assets/stacks.jpg` are canvas screenshots from the live games captured 2026-12-12; no generated artwork substitutes for screenshots. `assets/icon.svg` is a simple original cube favicon. Images use contain sizing to avoid cropping game content. `README.md` documents adding a card and Pages setup. `.nojekyll` enables ordinary static serving.
+
+## Links
+- Repo: https://github.com/johncbowers/ICERM-showcase
+- Intended gallery: https://johncbowers.github.io/ICERM-showcase/
+- ModCube play/source: https://johncbowers.github.io/ModCube/ and https://github.com/johncbowers/ModCube
+- Stacks play/source: https://johncbowers.github.io/stacks-game/ and https://github.com/johncbowers/stacks-game
+- Workshop: https://abramsaaron.github.io/ICERM-Coding-Workshop-2026/
+
+## Development and verification
+Completed: gallery design/content, mobile CSS, game screenshots, README/handoff. Both live game pages were opened successfully; screenshot crops were visually inspected. Link/image structure is checked before source publication. The website should be visually checked in a browser after Pages deployment, including keyboard traversal and mobile layout. Do not infer visual QA from source checks.
+
+No mathematical algorithms are implemented here; descriptions should accurately summarize the linked games. Screenshots show representative states, not solver proofs. Game source remains in the original repositories.
+
+## Run and deploy
+Open `index.html` directly; no installation needed. Publish files at the root of `johncbowers/ICERM-showcase` and use GitHub Pages from `main`, root. The expected URL is only live after Pages setup/deployment succeeds; verify it before claiming publication. Add projects by duplicating an article card, replacing all content/links and adding a screenshot; see README.
+
+## Outstanding
+Add further workshop projects as requested. Check the live gallery after Pages has deployed. No forms, analytics, search/filter, or embedded games are included; this is a concise launch point for playing the projects.
